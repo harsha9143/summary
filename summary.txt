@@ -1,0 +1,7 @@
+package.json is the file that contains meta data about project and manage dependencies, scripts and configurations.
+
+Nodemon is a dev dependency essential while developing a node project. It re runs the server every time the changes are detected in the project.
+
+Dependencies are the essential tools required for production as well as development of application. Example: express
+
+Dev dependencies are the tools necessary for developing the code. It makes the things easier for a developer. Example: nodemon
